@@ -14,7 +14,7 @@ We use this section to tell people about which versions of your project are curr
 The Mifos community take security bugs seriously.
 We appreciate your efforts to responsibly disclose your findings, and will make every effort to acknowledge your contributions.
 
-> **Please do not report security vulnerabilities through public GitHub issues, Jira, Slack discussions, or pull requests.**.
+> **Please do not report security vulnerabilities through public GitHub issues, Jira, Slack discussions, or pull requests.**
 
 Instead, please report them by emailing:
 
